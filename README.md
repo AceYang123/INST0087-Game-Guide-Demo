@@ -7,7 +7,7 @@ This repository contains the teacher's Game Guide Website demos for each lesson.
 | HTML Part I | [01-HTML-Part-1/index.html](01-HTML-Part-1/index.html) | HTML syntax, document structure, headings and paragraphs |
 | HTML Part II | [02-HTML-Part-2/index.html](02-HTML-Part-2/index.html) | Semantic text, hyperlinks, local images and relative paths |
 | HTML Part III | [Starter](03-HTML-Part-3/starter/index.html) · [Completed demo](03-HTML-Part-3/index.html) | Nested lists and a connected Gaming Tips page |
-| HTML Part IV | [Starter](04-HTML-Part-4/starter/index.html) · [Completed demo](04-HTML-Part-4/index.html) | Game comparison table in Games and consistent three-page navigation |
+| HTML Part IV | [Starter](04-HTML-Part-4/starter/index.html) · [Completed demo](04-HTML-Part-4/index.html) | Game comparison table at the bottom of Games |
 
 ## How to use a demo
 
@@ -21,6 +21,6 @@ The two local JPEG images are original illustrative toy-diorama photographs gene
 
 From HTML Part III onward, the examples use the student's chosen games, 金铲铲之战 and 三角洲行动. Part I and Part II remain unchanged as historical snapshots. Begin with the [Part III starter](03-HTML-Part-3/starter/index.html), which retains the two-page structure and updates the game information and local illustrative images. Build the [completed Part III demo](03-HTML-Part-3/index.html) by creating `tips.html`, adding nested unordered and ordered lists, and connecting the three pages. The game information and tips are illustrative teaching examples, not an authoritative strategy guide. The two new images are original teaching illustrations, not official screenshots or promotional artwork. No CSS or JavaScript is used.
 
-HTML Part IV starts with the three-page Part III snapshot. In the [completed Part IV demo](04-HTML-Part-4/games.html), the Games page ends with a Game Comparison heading and a four-column table (one header row and two game rows). Difficulty is an example personal rating. The same Home, Games and Gaming Tips navigation follows the main heading on all three pages. No new web page, CSS or JavaScript is introduced.
+HTML Part IV starts with the three-page Part III snapshot. In the [completed Part IV demo](04-HTML-Part-4/games.html), the Games page ends with a Game Comparison heading and a four-column table (one header row and two game rows). Difficulty is an example personal rating. The existing ordinary links from Part III are preserved. A shared navigation bar will be introduced later with semantic page structure in Accessibility. No new web page, CSS or JavaScript is introduced.
 
 Use each teacher demo as a reference for your own project. Keep your own chosen games and write your own content. Later lessons will be added as separate snapshots; earlier versions will remain unchanged.
