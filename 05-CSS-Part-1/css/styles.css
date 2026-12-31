@@ -1,5 +1,5 @@
 body {
-  background-color: black;
+  background-color: #19232f;
 }
 
 h1, h2, h3 {
@@ -8,11 +8,11 @@ h1, h2, h3 {
 }
 
 h1 {
-  color: whitesmoke;
+  color: #f0f5fa;
 }
 
 h2, h3 {
-  color: gold;
+  color: #dce7f2;
 }
 
 .featured {
@@ -20,24 +20,24 @@ h2, h3 {
 }
 
 p {
-  color: whitesmoke;
+  color: #bccad7;
   font-family: sans-serif;
 }
 
 li, td, caption {
-  color: whitesmoke;
+  color: #bccad7;
   font-family: sans-serif;
 }
 
 a {
-  color: turquoise;
+  color: lightskyblue;
   font-family: sans-serif;
   font-weight: bold;
 }
 
 th {
-  background-color: darkslategray;
-  color: white;
+  background-color: #30495e;
+  color: #f0f5fa;
   font-family: sans-serif;
   font-weight: bold;
 }
