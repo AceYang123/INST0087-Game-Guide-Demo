@@ -33,16 +33,16 @@ Follow the guided practice section:
 
 1. Create `css/styles.css` beside the `images/` folder.
 2. Add `<link rel="stylesheet" href="css/styles.css">` to the head of each HTML file.
-3. Set the body background to `black`.
-4. Use `h1, h2, h3` to set the shared heading font and weight. Use separate rules to give the main heading a light colour and the secondary headings a gold colour.
+3. Set the body background to the supplied dark blue-grey colour value `#19232f`.
+4. Use `h1, h2, h3` to set the shared heading font and weight. Use separate rules to give the main heading near-white text and the secondary headings a softly tinted white.
 5. Add the same `featured` class to Carry, Helmet, Check items and Check gear in `tips.html`; use `.featured` to set their font weight to `bold`.
-6. Use basic selectors and grouped selectors to give paragraphs, list items, table data and captions light text; give links turquoise text and table headers a dark slate background. Use named colours and the basic font properties.
+6. Use basic selectors and grouped selectors to give paragraphs, list items, table data and captions light text; give links light blue text (`lightskyblue`) and table headers a lighter blue-grey background. Use the supplied colour values directly; the meaning and construction of hexadecimal colours will be taught in Part II.
 7. Check the existing links, images, lists and comparison table. Do not style individual ordered-list steps yet; contextual selectors are introduced in Part II.
 
-The [completed demo](05-CSS-Part-1/index.html) shows the first version of the final dark gaming theme. It uses only one [external stylesheet](05-CSS-Part-1/css/styles.css). The original HTML content, list hierarchy, images and table are preserved; no new webpage, navigation bar, JavaScript or CSS Part II styling is introduced.
+The [completed demo](05-CSS-Part-1/index.html) establishes a restrained dark blue-grey gaming theme. It uses only one [external stylesheet](05-CSS-Part-1/css/styles.css). The original HTML content, list hierarchy, images and table are preserved; no new webpage, navigation bar, JavaScript or contextual selectors are introduced.
 
 Use each teacher demo as a reference for your own project. Keep your own chosen games and write your own content. Later lessons will be added as separate snapshots; earlier versions will remain unchanged.
 
 ## CSS Part II — refine the same design
 
-Start with the [Part II starter](06-CSS-Part-2/starter/index.html), an exact copy of the completed Part I website. The [completed demo](06-CSS-Part-2/index.html) retains all three HTML pages and images. Preserve the dark background, light text, gold headings and turquoise links established in Part I. Use contextual selectors to italicise ordered-list steps. Refactor repeated text properties into `body` using inheritance, introduce precise hexadecimal colours, relative heading font sizes and a font fallback, highlight featured tips in gold, and refine table cell backgrounds. Practise specificity and background images separately; a background image is not required in the final design. Check the stylesheet with the W3C CSS Validator. No layout properties or JavaScript are added.
+Start with the [Part II starter](06-CSS-Part-2/starter/index.html), an exact copy of the completed Part I website. The [completed demo](06-CSS-Part-2/index.html) retains all three HTML pages and images. Preserve the exact dark blue-grey background, soft light text and ice-blue links established in Part I. Use contextual selectors to italicise ordered-list steps. Refactor repeated text properties into `body` using inheritance, explain hexadecimal colour values and other colour formats, introduce relative heading font sizes and a font fallback, highlight featured tips with muted light blue, and refine table cell backgrounds. Practise specificity and background images separately; a background image is not required in the final design. Check the stylesheet with the W3C CSS Validator. No layout properties or JavaScript are added.
