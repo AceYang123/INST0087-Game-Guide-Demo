@@ -32,12 +32,12 @@ Follow Section 5 (slides 130–153):
 
 1. Create `css/styles.css` beside the `images/` folder.
 2. Add `<link rel="stylesheet" href="css/styles.css">` to the head of each HTML file.
-3. Set the body background to `lightyellow` for the first test, then change it to `ghostwhite`.
+3. Set the body background to `lightyellow` for the first test, then change it to `whitesmoke`.
 4. Use `h1, h2, h3` to set the heading colour to `midnightblue`, font family to `sans-serif`, and font weight to `bold`.
-5. Add the same `featured` class to Carry, Helmet, Check items and Check gear in `tips.html`; use `.featured` to set their background to `lightyellow`.
+5. Add the same `featured` class to Carry, Helmet, Check items and Check gear in `tips.html`; use `.featured` to set their font weight to `bold`.
 6. Use `ol li` to set the ordered-list steps to italic.
-7. For the independent task, set the colour of paragraphs to `darkgreen`.
-8. For the project homework, add the `sans-serif` font family to all paragraphs and set the text colour of all list items to `darkgreen`. Check that the existing links, images, lists and comparison table still work.
+7. For the independent task, set the colour of paragraphs to `darkslategray`.
+8. For the project homework, add `sans-serif` to all paragraphs; use `li, td, caption` to set `darkslategray` text and `sans-serif` font. Use `a` to set `teal` text, `sans-serif` font, and `bold` font weight. Use `th` to set a `midnightblue` background, `white` text, `sans-serif` font, and `bold` font weight. Check the existing links, images, lists and comparison table. Retain all four featured items and six italic ordered-list steps. Slide 153 shows the expected final appearance.
 
 The [completed demo](05-CSS-Part-1/index.html) shows the result after the independent task and project homework. It uses only one [external stylesheet](05-CSS-Part-1/css/styles.css). The original HTML content, list hierarchy, images and table are preserved; no new webpage, navigation bar, JavaScript or CSS Part II styling is introduced.
 

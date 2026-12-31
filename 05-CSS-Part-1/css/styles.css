@@ -1,5 +1,5 @@
 body {
-  background-color: ghostwhite;
+  background-color: whitesmoke;
 }
 
 h1, h2, h3 {
@@ -9,7 +9,7 @@ h1, h2, h3 {
 }
 
 .featured {
-  background-color: lightyellow;
+  font-weight: bold;
 }
 
 ol li {
@@ -17,10 +17,24 @@ ol li {
 }
 
 p {
-  color: darkgreen;
+  color: darkslategray;
   font-family: sans-serif;
 }
 
-li {
-  color: darkgreen;
+li, td, caption {
+  color: darkslategray;
+  font-family: sans-serif;
+}
+
+a {
+  color: teal;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+
+th {
+  background-color: midnightblue;
+  color: white;
+  font-family: sans-serif;
+  font-weight: bold;
 }
