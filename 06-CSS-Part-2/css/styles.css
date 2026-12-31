@@ -1,0 +1,51 @@
+body {
+  background-color: #111827;
+  color: #e2e8f0;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+}
+
+h1 {
+  color: #f8fafc;
+  font-size: 2em;
+}
+
+h2, h3 {
+  color: #fbbf24;
+}
+
+h2 {
+  font-size: 1.5em;
+}
+
+h3 {
+  font-size: 1.2em;
+}
+
+.featured {
+  color: #fbbf24;
+  font-weight: bold;
+}
+
+ol li {
+  font-style: italic;
+}
+
+a {
+  color: #5eead4;
+  font-weight: bold;
+}
+
+caption {
+  color: #fbbf24;
+  font-weight: bold;
+}
+
+th {
+  background-color: #334155;
+  color: #f8fafc;
+}
+
+td {
+  background-color: #1e293b;
+}

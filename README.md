@@ -42,3 +42,7 @@ Follow Section 5 (slides 130–153):
 The [completed demo](05-CSS-Part-1/index.html) shows the result after the independent task and project homework. It uses only one [external stylesheet](05-CSS-Part-1/css/styles.css). The original HTML content, list hierarchy, images and table are preserved; no new webpage, navigation bar, JavaScript or CSS Part II styling is introduced.
 
 Use each teacher demo as a reference for your own project. Keep your own chosen games and write your own content. Later lessons will be added as separate snapshots; earlier versions will remain unchanged.
+
+## CSS Part II — proposed project demo
+
+Start with the [Part II starter](06-CSS-Part-2/starter/index.html), an exact copy of the completed Part I website. The [completed demo](06-CSS-Part-2/index.html) retains all three HTML pages and images. Refactor shared text properties into `body`, retain specific heading and link rules, use hexadecimal colours and relative heading font sizes, and provide a font fallback. Highlight featured tips in gold and use contrasting table cell backgrounds. Practise specificity and background images separately; a background image is not required in the final design. Check the stylesheet with the W3C CSS Validator. No layout properties or JavaScript are added. This demo is the proposed visual target for the forthcoming lesson.

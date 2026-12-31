@@ -1,0 +1,40 @@
+body {
+  background-color: whitesmoke;
+}
+
+h1, h2, h3 {
+  color: midnightblue;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+
+.featured {
+  font-weight: bold;
+}
+
+ol li {
+  font-style: italic;
+}
+
+p {
+  color: darkslategray;
+  font-family: sans-serif;
+}
+
+li, td, caption {
+  color: darkslategray;
+  font-family: sans-serif;
+}
+
+a {
+  color: teal;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+
+th {
+  background-color: midnightblue;
+  color: white;
+  font-family: sans-serif;
+  font-weight: bold;
+}
