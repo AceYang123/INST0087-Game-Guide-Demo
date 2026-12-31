@@ -1,39 +1,42 @@
 body {
-  background-color: whitesmoke;
+  background-color: black;
 }
 
 h1, h2, h3 {
-  color: midnightblue;
   font-family: sans-serif;
   font-weight: bold;
+}
+
+h1 {
+  color: whitesmoke;
+}
+
+h2, h3 {
+  color: gold;
 }
 
 .featured {
   font-weight: bold;
 }
 
-ol li {
-  font-style: italic;
-}
-
 p {
-  color: darkslategray;
+  color: whitesmoke;
   font-family: sans-serif;
 }
 
 li, td, caption {
-  color: darkslategray;
+  color: whitesmoke;
   font-family: sans-serif;
 }
 
 a {
-  color: teal;
+  color: turquoise;
   font-family: sans-serif;
   font-weight: bold;
 }
 
 th {
-  background-color: midnightblue;
+  background-color: darkslategray;
   color: white;
   font-family: sans-serif;
   font-weight: bold;
