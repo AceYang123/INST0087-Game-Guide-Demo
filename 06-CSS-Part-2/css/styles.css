@@ -1,17 +1,17 @@
 body {
-  background-color: #111827;
-  color: #e2e8f0;
+  background-color: #19232f;
+  color: #bccad7;
   font-family: Arial, sans-serif;
   font-size: 18px;
 }
 
 h1 {
-  color: #f8fafc;
+  color: #f0f5fa;
   font-size: 2em;
 }
 
 h2, h3 {
-  color: #fbbf24;
+  color: #dce7f2;
 }
 
 h2 {
@@ -23,7 +23,7 @@ h3 {
 }
 
 .featured {
-  color: #fbbf24;
+  color: #b5d9f4;
   font-weight: bold;
 }
 
@@ -32,20 +32,20 @@ ol li {
 }
 
 a {
-  color: #5eead4;
+  color: #87cefa;
   font-weight: bold;
 }
 
 caption {
-  color: #fbbf24;
+  color: #dce7f2;
   font-weight: bold;
 }
 
 th {
-  background-color: #334155;
-  color: #f8fafc;
+  background-color: #30495e;
+  color: #f0f5fa;
 }
 
 td {
-  background-color: #1e293b;
+  background-color: #222f3e;
 }
