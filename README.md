@@ -8,7 +8,8 @@ This repository contains the teacher's Game Guide Website demos for each lesson.
 | HTML Part II | [02-HTML-Part-2/index.html](02-HTML-Part-2/index.html) | Semantic text, hyperlinks, local images and relative paths |
 | HTML Part III | [Starter](03-HTML-Part-3/starter/index.html) · [Completed demo](03-HTML-Part-3/index.html) | Nested lists and a connected Gaming Tips page |
 | HTML Part IV | [Starter](04-HTML-Part-4/starter/index.html) · [Completed demo](04-HTML-Part-4/index.html) | Game comparison table at the bottom of Games |
-| CSS Part I | [Starter](05-CSS-Part-1/starter/index.html) · [Completed demo](05-CSS-Part-1/index.html) | External CSS, basic properties, grouping, class and contextual selectors |
+| CSS Part I | [Starter](05-CSS-Part-1/starter/index.html) · [Completed demo](05-CSS-Part-1/index.html) | External CSS, basic properties, grouping and basic selectors |
+| CSS Part II | [Starter](06-CSS-Part-2/starter/index.html) · [Completed demo](06-CSS-Part-2/index.html) | Compound and contextual selectors, cascade, units, colours, fonts and validation |
 
 ## How to use a demo
 
@@ -28,21 +29,20 @@ HTML Part IV starts with the three-page Part III snapshot. In the [completed Par
 
 The [starter](05-CSS-Part-1/starter/index.html) is an unchanged copy of the completed HTML Part IV website. It has all three HTML files and the local images, but no CSS file or stylesheet links. Work in a copy of the website folder.
 
-Follow Section 5 (slides 130–153):
+Follow the guided practice section:
 
 1. Create `css/styles.css` beside the `images/` folder.
 2. Add `<link rel="stylesheet" href="css/styles.css">` to the head of each HTML file.
-3. Set the body background to `lightyellow` for the first test, then change it to `whitesmoke`.
-4. Use `h1, h2, h3` to set the heading colour to `midnightblue`, font family to `sans-serif`, and font weight to `bold`.
+3. Set the body background to `black`.
+4. Use `h1, h2, h3` to set the shared heading font and weight. Use separate rules to give the main heading a light colour and the secondary headings a gold colour.
 5. Add the same `featured` class to Carry, Helmet, Check items and Check gear in `tips.html`; use `.featured` to set their font weight to `bold`.
-6. Use `ol li` to set the ordered-list steps to italic.
-7. For the independent task, set the colour of paragraphs to `darkslategray`.
-8. For the project homework, add `sans-serif` to all paragraphs; use `li, td, caption` to set `darkslategray` text and `sans-serif` font. Use `a` to set `teal` text, `sans-serif` font, and `bold` font weight. Use `th` to set a `midnightblue` background, `white` text, `sans-serif` font, and `bold` font weight. Check the existing links, images, lists and comparison table. Retain all four featured items and six italic ordered-list steps. Slide 153 shows the expected final appearance.
+6. Use basic selectors and grouped selectors to give paragraphs, list items, table data and captions light text; give links turquoise text and table headers a dark slate background. Use named colours and the basic font properties.
+7. Check the existing links, images, lists and comparison table. Do not style individual ordered-list steps yet; contextual selectors are introduced in Part II.
 
-The [completed demo](05-CSS-Part-1/index.html) shows the result after the independent task and project homework. It uses only one [external stylesheet](05-CSS-Part-1/css/styles.css). The original HTML content, list hierarchy, images and table are preserved; no new webpage, navigation bar, JavaScript or CSS Part II styling is introduced.
+The [completed demo](05-CSS-Part-1/index.html) shows the first version of the final dark gaming theme. It uses only one [external stylesheet](05-CSS-Part-1/css/styles.css). The original HTML content, list hierarchy, images and table are preserved; no new webpage, navigation bar, JavaScript or CSS Part II styling is introduced.
 
 Use each teacher demo as a reference for your own project. Keep your own chosen games and write your own content. Later lessons will be added as separate snapshots; earlier versions will remain unchanged.
 
-## CSS Part II — proposed project demo
+## CSS Part II — refine the same design
 
-Start with the [Part II starter](06-CSS-Part-2/starter/index.html), an exact copy of the completed Part I website. The [completed demo](06-CSS-Part-2/index.html) retains all three HTML pages and images. Refactor shared text properties into `body`, retain specific heading and link rules, use hexadecimal colours and relative heading font sizes, and provide a font fallback. Highlight featured tips in gold and use contrasting table cell backgrounds. Practise specificity and background images separately; a background image is not required in the final design. Check the stylesheet with the W3C CSS Validator. No layout properties or JavaScript are added. This demo is the proposed visual target for the forthcoming lesson.
+Start with the [Part II starter](06-CSS-Part-2/starter/index.html), an exact copy of the completed Part I website. The [completed demo](06-CSS-Part-2/index.html) retains all three HTML pages and images. Preserve the dark background, light text, gold headings and turquoise links established in Part I. Use contextual selectors to italicise ordered-list steps. Refactor repeated text properties into `body` using inheritance, introduce precise hexadecimal colours, relative heading font sizes and a font fallback, highlight featured tips in gold, and refine table cell backgrounds. Practise specificity and background images separately; a background image is not required in the final design. Check the stylesheet with the W3C CSS Validator. No layout properties or JavaScript are added.
