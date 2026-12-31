@@ -1,0 +1,26 @@
+body {
+  background-color: ghostwhite;
+}
+
+h1, h2, h3 {
+  color: midnightblue;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+
+.featured {
+  background-color: lightyellow;
+}
+
+ol li {
+  font-style: italic;
+}
+
+p {
+  color: darkgreen;
+  font-family: sans-serif;
+}
+
+li {
+  color: darkgreen;
+}
